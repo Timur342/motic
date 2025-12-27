@@ -1,0 +1,41 @@
+body {
+    font-family: sans-seri
+}
+header{
+
+    background-color: rgb(104, 164, 231);
+}
+.logo{
+    border-radius: 10px;
+    margin: 10px;
+    padding: 10px;
+}
+h1{
+color:rgb(82, 125, 218);
+border-radius: 10px;
+border: 1px solid  black;
+margin:10px;
+text-align: center;
+background-color: aliceblue;
+
+
+}
+footer p{
+    border: 3px solid grey; background-color: rgb(82, 125, 218);}
+    .van{
+background-color: rgb(82, 125, 218);;
+color:black ;
+border-radius: 9px;
+margin: 10px;
+    }
+    main{
+
+        background-color: rgb(196, 216, 236);
+    }
+    p{
+        font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    }
+     footer{
+
+        background-color: rgb(255, 255, 255);
+     }
